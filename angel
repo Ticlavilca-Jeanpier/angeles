@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clínica de Heridas Los Ángeles</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #e0f7fa 0%, #f3e5f5 100%);
+            min-height: 100vh;
+            margin: 0;
+            padding: 0;
+        }
+        .header {
+            background-color: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(10px);
+            border-bottom: 2px solid #007bff;
+        }
+        .service-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+        }
+        .fade-in {
+            animation: fadeIn 1s ease-in;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .bg-hero {
+            background-image: url('https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/f1b05873-9d72-4a70-b737-dd02a576558e.png');
+            background-size: cover;
+            background-position: center;
+            height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+    </style>
+</head>
+<body class="bg-gray-100">
+    <!-- Header Section -->
+    <header class="header sticky top-0 z-50 shadow-lg">
+        <div class="container mx-auto px-4 py-6">
+            <div class="flex justify-between items-center">
+                <h1 id="title" class="text-3xl font-bold text-blue-600">Clínica de Heridas Los Ángeles</h1>
+                <div class="text-lg font-semibold text-gray-700">
+                    <span>Teléfono: </span><a id="phone" href="tel:5525056673" class="text-blue-500 hover:text-blue-700">552 505 6673</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section with Image -->
+    <section class="bg-hero fade-in">
+        <div class="text-center">
+            <h2 class="text-4xl md:text-6xl font-extrabold mb-4">Cuidado Especializado para Heridas</h2>
+            <p class="text-xl md:text-2xl">Atención integral y profesional para tu salud</p>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <main class="container mx-auto px-4 py-12">
+        <h3 class="text-3xl font-semibold text-center mb-10 text-gray-800">Nuestros Servicios</h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            <div class="service-card bg-white p-6 rounded-lg shadow-md fade-in">
+                <div class="text-center">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/538c11a9-1815-4553-89dc-e10566dca388.png" alt="Illustrative diagram showing specialized foot care for diabetic patients with medical annotations and foot anatomy highlighting care points" class="w-full h-32 object-cover rounded mb-4" onerror="this.style.display='none'">
+                    <h4 class="text-xl font-bold text-blue-600 mb-3">Atención de Pie Diabético Especializado</h4>
+                    <p class="text-gray-600">Tratamiento cuidadoso y preventivo para pies diabéticos, enfocándonos en la salud vascular y la prevención de complicaciones.</p>
+                </div>
+            </div>
+            <div class="service-card bg-white p-6 rounded-lg shadow-md fade-in">
+                <div class="text-center">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/43366b4f-9895-488e-bd60-f4bb08279bb4.png" alt="Medical illustration depicting varicose ulcer treatment with leg wound healing stages and care instructions" class="w-full h-32 object-cover rounded mb-4" onerror="this.style.display='none'">
+                    <h4 class="text-xl font-bold text-pink-600 mb-3">Tratamiento de Úlceras Varicosas</h4>
+                    <p class="text-gray-600">Terapias avanzadas para el tratamiento de úlceras venosas, promoviendo la cicatrización y mejorando la calidad de vida.</p>
+                </div>
+            </div>
+            <div class="service-card bg-white p-6 rounded-lg shadow-md fade-in">
+                <div class="text-center">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/2d9f8721-ae23-44bb-a74d-d9f53f5e7e22.png" alt="Visual representation of surgical wound care showing sterile dressing, healing process, and surgical site management" class="w-full h-32 object-cover rounded mb-4" onerror="this.style.display='none'">
+                    <h4 class="text-xl font-bold text-green-600 mb-3">Tratamiento para Heridas Quirúrgicas</h4>
+                    <p class="text-gray-600">Cuidado postoperatorio especializado para heridas quirúrgicas, asegurando una recuperación rápida y sin complicaciones.</p>
+                </div>
+            </div>
+            <div class="service-card bg-white p-6 rounded-lg shadow-md fade-in">
+                <div class="text-center">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/5ef0ddc3-a993-48b5-aec3-b13316d1c781.png" alt="Graphic depiction of burn treatment protocols including cooling, bandaging, and recovery stages for different burn degrees" class="w-full h-32 object-cover rounded mb-4" onerror="this.style.display='none'">
+                    <h4 class="text-xl font-bold text-orange-600 mb-3">Tratamiento por Quemaduras</h4>
+                    <p class="text-gray-600">Atención inmediata y especializada para quemaduras de grados leves a graves, con énfasis en la prevención de infecciones.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Call to Action -->
+    <section class="bg-blue-50 py-12">
+        <div class="container mx-auto px-4 text-center">
+            <h3 class="text-3xl font-semibold mb-6 text-gray-800">¿Listo para atender tus heridas?</h3>
+            <p class="text-lg mb-8 text-gray-600">Contáctanos hoy mismo para una consulta personalizada y recupera tu salud con expertos.</p>
+            <a href="tel:5525056673" class="bg-blue-600 text-white px-8 py-4 rounded-full text-xl font-bold hover:bg-blue-700 transition duration-300 inline-block">Llamar Ahora</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-6">
+        <div class="container mx-auto px-4 text-center">
+            <p>© 2023 Clínica de Heridas Los Ángeles. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Simple JavaScript for animations and interactivity
+        document.addEventListener('DOMContentLoaded', function() {
+            const title = document.getElementById('title');
+            const phone = document.getElementById('phone');
+
+            // Ensure phone link works and add some animation
+            setTimeout(() => {
+                title.style.transform = 'scale(1.05)';
+                setTimeout(() => title.style.transform = 'scale(1)', 200);
+            }, 1000);
+
+            // Animate service cards on scroll
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.animationDelay = '0.2s';
+                        entry.target.classList.add('animated');
+                    }
+                });
+            });
+
+            document.querySelectorAll('.service-card').forEach(card => {
+                observer.observe(card);
+            });
+        });
+    </script>
+</body>
+</html>
+</content>
+</create_file>
